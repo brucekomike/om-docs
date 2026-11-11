@@ -1,5 +1,13 @@
 # config
 
+```{warning}
+**Deprecated — 已弃用.** 统一登录（unified login）现已改用 **Casdoor**，本页仅作为历史记录保留。
+Unified login now runs on **Casdoor**; this page is kept for reference only.
+
+以下 LDAP 联邦配置属于旧方案。
+The LDAP federation setup below belongs to that retired scheme.
+```
+
 ## ldap federation
 main config
 - ldap://127.0.0.1:389

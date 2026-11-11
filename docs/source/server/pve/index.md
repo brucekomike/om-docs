@@ -1,4 +1,5 @@
 # pve
 ```{toctree}
 setup
+cluster
 ```

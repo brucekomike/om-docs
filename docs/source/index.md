@@ -21,4 +21,5 @@ server/tools/index
 server/ubuntu/index
 server/debian/index
 server/pve/index
+server/containers/index
 ```

@@ -1,5 +1,10 @@
 # openldap
 
+```{warning}
+**Deprecated — 已弃用.** 此 openldap 为旧 Keycloak 统一登录的 LDAP 后端；统一登录现已改用 **Casdoor**，本页仅作为历史记录保留。
+This openldap was the LDAP backend for the retired Keycloak unified login, which now runs on **Casdoor**; kept for reference only.
+```
+
 ## installation
 ```
 sudo apt install slapd

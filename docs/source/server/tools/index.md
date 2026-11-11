@@ -31,3 +31,8 @@ example
 export md_url={{mdurl}}
 mdx $md_url/server/ubuntu/mediawiki/install.md.txt
 ```
+
+```{toctree}
+:maxdepth: 2
+glab
+```
